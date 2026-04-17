@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Online Quiz System</h1>
+
+        <section id="setup-screen" class="panel">
+            <h2>Quiz Settings</h2>
+
+            <label for="topic">Select Topic</label>
+            <select id="topic">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+
+            <label for="question-count">Number of Questions</label>
+            <select id="question-count">
+                <option value="3">3 Questions</option>
+                <option value="5">5 Questions</option>
+                <option value="7">7 Questions</option>
+            </select>
+
+            <label for="time-limit">Time Limit</label>
+            <select id="time-limit">
+                <option value="3">3 Minutes</option>
+                <option value="5">5 Minutes</option>
+                <option value="10">10 Minutes</option>
+            </select>
+
+            <button id="start-btn">Start Quiz</button>
+        </section>
+
+        <section id="quiz-screen" class="panel hidden">
+            <div class="quiz-top">
+                <p id="quiz-info"></p>
+                <p id="timer">Time: 00:00</p>
+            </div>
+
+            <div class="question-box">
+                <p id="question-number"></p>
+                <h2 id="question-text"></h2>
+                <img id="question-image" alt="Question image" class="question-image hidden">
+                <div id="options"></div>
+            </div>
+
+            <div class="navigation">
+                <button id="prev-btn">Previous</button>
+                <button id="next-btn">Next</button>
+                <button id="submit-btn">Submit Quiz</button>
+            </div>
+        </section>
+
+        <section id="result-screen" class="panel hidden">
+            <h2>Result</h2>
+            <p id="score"></p>
+            <div id="review"></div>
+            <button id="restart-btn">Take Another Quiz</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
